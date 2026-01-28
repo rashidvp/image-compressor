@@ -98,10 +98,10 @@ export default function App() {
   return (
     <div className="page">
       <div className="card">
-        <h1>🎯 Image Compressor</h1>
-        <p className="subtitle">
+        <h1>🎯 Image Compressor</h1><br></br>
+        {/* <p className="subtitle">
           Target size (KB) · Dark mode · No backend
-        </p>
+        </p> */}
 
         {/* Upload with preview */}
         <label className="upload-box">
